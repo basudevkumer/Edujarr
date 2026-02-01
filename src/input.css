@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Saira", sans-serif;
+}
+
+.navbarLink {
+  @apply font-medium text-xl/[26px] text-[#1B2336] hover:text-[#2AAA94] transition duration-300 ease-in-out flex items-center gap-x-2;
+}
